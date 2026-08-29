@@ -28,7 +28,7 @@ body {
     margin: 0;
     min-width: 320px;
     overflow-x: hidden;
-    background: radial-gradient(circle at 78% 8%, rgba(25, 203, 184, .09), transparent 28rem), var(--bg);
+    background: radial-gradient(circle at 78% 8%, rgba(25, 203, 184, .09),#f4c95d1c, transparent 28rem), var(--bg);
     color: var(--ink);
     font-family: var(--body);
     line-height: 1.5
@@ -42,10 +42,12 @@ a {
 button,
 input {
     font: inherit;
+    
 }
 
 button {
     cursor: pointer;
+    
 }
 
 ::selection {
@@ -114,7 +116,7 @@ header {
     z-index: 40;
     border-bottom: 1px solid rgba(38, 49, 59, .75);
     background: rgba(11, 14, 21, .8);
-    backdrop-filter: blur(18px);
+    backdrop-filter: blur(8px);
     border-radius: 40px;
     margin-top: 20px;
     margin-left: 20px;
@@ -135,7 +137,8 @@ header {
 .brand {
     display: flex;
     align-items: center;
-    gap: 12px
+    gap: 12px;
+    margin-left: 25px;
 }
 
 .terminal {
@@ -145,7 +148,8 @@ header {
     height: 36px;
     border: 1px solid rgba(25, 203, 184, .65);
     color: var(--teal);
-    font: 16px var(--mono)
+    font: 16px var(--mono);
+    
 }
 
 .brand-name {
@@ -165,7 +169,16 @@ header {
     font: 10px var(--mono);
     letter-spacing: .17em;
     text-transform: uppercase
+
+
 }
+
+.header-cta{
+    
+    margin-right: 25px;
+}
+
+
 
 .desktop-nav a {
     color: var(--muted);
@@ -253,7 +266,7 @@ footer {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    background: var(--teal);
+    background: var(--yellow);
     padding: 14px 20px;
     color: var(--bg);
     transition: transform .25s
@@ -486,13 +499,13 @@ section.band {
     border: 1px solid var(--line);
     background: var(--panel);
     margin-top: 60px;
-    transition: .3s
+    transition: .3s;
 }
 
 .project:hover,
 .small-card:hover {
     border-color: rgba(25, 203, 184, .5);
-    transform: translateY(-5px)
+    transform: translateY(-50px);
 }
 
 .project-visual {
@@ -540,13 +553,16 @@ section.band {
     font: 10px var(--mono);
     color: var(--muted);
     text-align: center
+    
 }
 
 .map-box.main {
     width: 160px;
     margin: auto;
     border-color: rgba(244, 201, 93, .6);
-    color: var(--yellow)
+    color: var(--yellow);
+    animation: float 5s ease-in-out infinite;
+    
 }
 
 .map-box.flow {
@@ -1042,14 +1058,17 @@ footer .wrap {
     .desktop-nav.open {
         display: flex;
         position: absolute;
-        top: 72px;
+        top: 82px;
         left: 0;
         right: 0;
         padding: 22px 20px;
-        background: var(--panel);
+        background: linear-gradient(90deg, var(--panel),#10151ef1,#10151e82);
         border-bottom: 1px solid var(--line);
         flex-direction: column;
-        gap: 18px
+        gap: 18px;
+        border-radius: 30px;
+        
+        
     }
 }
 
